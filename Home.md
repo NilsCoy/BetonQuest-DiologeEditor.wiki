@@ -36,6 +36,6 @@ Do not try to superimpose one dialog on another using the Load button 2 times! T
 It will also be better if you use the New Quest button when creating a new dialog after the previous one.
 
 
-### Communication with the developer
+# Communication with the developer
 
 My Discord: nilscoy
