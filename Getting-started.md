@@ -13,9 +13,13 @@ By pressing the mouse on the keys, you can connect opposite nodes:
 
 
 
+
+
 Using the top buttons, you can translate your dialog into a YML file, as well as save your work for future changes.
 
 ![image](https://github.com/NilsCoy/BetonQuest-DiologeEditor/assets/90455546/8f1c440c-5685-4cfe-b810-40697b0df005)
+
+
 
 
 
