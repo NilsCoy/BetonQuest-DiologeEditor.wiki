@@ -1,5 +1,10 @@
+## How to download the program
+
 To get started, download the latest version of the program: https://github.com/NilsCoy/BetonQuest-DiologeEditor/releases/tag/Release
-And don't forget to open it
+
+And don't forget to open it.
+
+## Work in the program
 
 Use the note buttons to create dialogues with the NPCs.
 
